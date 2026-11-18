@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationarcadia.com/sitemap.xml
